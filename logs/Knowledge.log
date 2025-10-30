@@ -1,0 +1,577 @@
+2025-10-30 10:27:33,621 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-10-30 10:27:33,623 - Knowledge - INFO - Starting Knowledge Graph processing with 50 threads
+2025-10-30 10:27:33,624 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-10-30 10:27:34,863 - Knowledge - INFO - load persisted knowledge: begin
+2025-10-30 10:27:34,869 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-10-30 10:27:34,870 - Knowledge - INFO - load persisted knowledge: end
+2025-10-30 10:27:34,870 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2025-10-30 10:27:34,880 - Knowledge - INFO - Redis support added with prefix knowledge:b6789kj:
+2025-10-30 10:27:35,250 - Knowledge - INFO - load persisted docinfo: begin
+2025-10-30 10:27:35,253 - Knowledge - INFO - load persisted docinfo: end
+2025-10-30 10:27:35,254 - Knowledge - INFO - Populating ingest queue with source files...
+2025-10-30 10:27:35,339 - Knowledge - INFO - Added 130 files from /app/data/T0002/37509/b6789kj/crewAI-tools-37509 to ingest queue
+2025-10-30 10:27:35,340 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2025-10-30 10:27:35,341 - Knowledge - INFO - knowledge worker kw1 start
+2025-10-30 10:27:35,341 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2025-10-30 10:27:35,342 - Knowledge - INFO - [kw1] Queue=130, InProgress=0, PendingWorkers=0/1, Completed=0/130 (0.0%)
+2025-10-30 10:27:35,342 - Knowledge - INFO - knowledge worker kw2 start
+2025-10-30 10:27:35,342 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2025-10-30 10:27:35,342 - Knowledge - INFO - Dynamic batch size: 60 for queue=130
+2025-10-30 10:27:35,343 - Knowledge - INFO - [kw2] Queue=130, InProgress=0, PendingWorkers=0/2, Completed=0/130 (0.0%)
+2025-10-30 10:27:35,344 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/pyproject.toml
+2025-10-30 10:27:35,345 - Knowledge - INFO - knowledge worker kw3 start
+2025-10-30 10:27:35,345 - Knowledge - INFO - Dynamic batch size: 30 for queue=130
+2025-10-30 10:27:35,345 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2025-10-30 10:27:35,346 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/pyproject.toml (ext=.toml, size=1827)
+2025-10-30 10:27:35,347 - Knowledge - INFO - [kw3] Queue=70, InProgress=0, PendingWorkers=1/3, Completed=0/130 (0.0%)
+2025-10-30 10:27:35,347 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/composio_tool/composio_tool.py
+2025-10-30 10:27:35,348 - Knowledge - INFO - knowledge worker kw4 start
+2025-10-30 10:27:35,348 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2025-10-30 10:27:35,349 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/README.md
+2025-10-30 10:27:35,349 - Knowledge - INFO - Dynamic batch size: 20 for queue=70
+2025-10-30 10:27:35,350 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/composio_tool/README.md
+2025-10-30 10:27:35,350 - Knowledge - INFO - [kw4] Queue=40, InProgress=0, PendingWorkers=2/4, Completed=0/130 (0.0%)
+2025-10-30 10:27:35,351 - Knowledge - INFO - knowledge worker kw5 start
+2025-10-30 10:27:35,351 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/README.md (ext=.md, size=4111)
+2025-10-30 10:27:35,352 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2025-10-30 10:27:35,352 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_job_search_tool.py
+2025-10-30 10:27:35,353 - Knowledge - INFO - Dynamic batch size: 20 for queue=40
+2025-10-30 10:27:35,353 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/composio_tool/README.md (ext=.md, size=1750)
+2025-10-30 10:27:35,354 - Knowledge - INFO - [kw5] Queue=20, InProgress=0, PendingWorkers=3/5, Completed=0/130 (0.0%)
+2025-10-30 10:27:35,354 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/spider_tool_test.py
+2025-10-30 10:27:35,355 - Knowledge - INFO - knowledge worker kw6 start
+2025-10-30 10:27:35,355 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2025-10-30 10:27:35,355 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_webpage_to_markdown_tool.py
+2025-10-30 10:27:35,356 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/linkup/linkup_search_tool.py
+2025-10-30 10:27:35,356 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_crawl_website_tool/firecrawl_crawl_website_tool.py
+2025-10-30 10:27:35,362 - Knowledge - INFO - Dynamic batch size: 20 for queue=20
+2025-10-30 10:27:35,363 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/spider_tool_test.py (ext=.py, size=1608)
+2025-10-30 10:27:35,364 - Knowledge - INFO - knowledge worker kw7 start
+2025-10-30 10:27:35,364 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2025-10-30 10:27:35,365 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_webpage_to_markdown_tool.py (ext=.py, size=1638)
+2025-10-30 10:27:35,366 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/linkup/README.md
+2025-10-30 10:27:35,366 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_crawl_website_tool/README.md
+2025-10-30 10:27:35,377 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/file_read_tool_test.py
+2025-10-30 10:27:35,403 - Knowledge - INFO - knowledge worker kw8 start
+2025-10-30 10:27:35,404 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_web_search_tool.py
+2025-10-30 10:27:35,404 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2025-10-30 10:27:35,407 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/linkup/README.md (ext=.md, size=2367)
+2025-10-30 10:27:35,407 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_crawl_website_tool/README.md (ext=.md, size=2072)
+2025-10-30 10:27:35,410 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/file_read_tool_test.py (ext=.py, size=2516)
+2025-10-30 10:27:35,416 - Knowledge - INFO - knowledge worker kw9 start
+2025-10-30 10:27:35,416 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2025-10-30 10:27:35,417 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/README.md
+2025-10-30 10:27:35,419 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/weaviate_tool/README.md
+2025-10-30 10:27:35,422 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/weaviate_tool/README.md (ext=.md, size=2799)
+2025-10-30 10:27:35,422 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/exa_tools/README.md
+2025-10-30 10:27:35,425 - Knowledge - INFO - knowledge worker kw10 start
+2025-10-30 10:27:35,425 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2025-10-30 10:27:35,426 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/base_tool_test.py
+2025-10-30 10:27:35,427 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/README.md (ext=.md, size=3956)
+2025-10-30 10:27:35,427 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/weaviate_tool/vector_search.py
+2025-10-30 10:27:35,431 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/exa_tools/README.md (ext=.md, size=1494)
+2025-10-30 10:27:35,432 - Knowledge - INFO - knowledge worker kw11 start
+2025-10-30 10:27:35,432 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/base_tool_test.py (ext=.py, size=4269)
+2025-10-30 10:27:35,433 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_scholar_search_tool.py
+2025-10-30 10:27:35,433 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2025-10-30 10:27:35,435 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/exa_tools/exa_search_tool.py
+2025-10-30 10:27:35,436 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_interpreter_tool/code_interpreter_tool.py
+2025-10-30 10:27:35,439 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/brave_search_tool_test.py
+2025-10-30 10:27:35,441 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_video_search_tool/youtube_video_search_tool.py
+2025-10-30 10:27:35,441 - Knowledge - INFO - knowledge worker kw12 start
+2025-10-30 10:27:35,443 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2025-10-30 10:27:35,444 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_text_writing_tool/pdf_text_writing_tool.py
+2025-10-30 10:27:35,452 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_interpreter_tool/README.md
+2025-10-30 10:27:35,452 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/brave_search_tool_test.py (ext=.py, size=1138)
+2025-10-30 10:27:35,454 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_video_search_tool/youtube_video_search_tool.py (ext=.py, size=1856)
+2025-10-30 10:27:35,455 - Knowledge - INFO - knowledge worker kw13 start
+2025-10-30 10:27:35,455 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2025-10-30 10:27:35,456 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/jina_scrape_website_tool/jina_scrape_website_tool.py
+2025-10-30 10:27:35,456 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/snowflake_search_tool_test.py
+2025-10-30 10:27:35,457 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_video_search_tool/README.md
+2025-10-30 10:27:35,458 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_interpreter_tool/README.md (ext=.md, size=1395)
+2025-10-30 10:27:35,459 - Knowledge - INFO - knowledge worker kw14 start
+2025-10-30 10:27:35,459 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2025-10-30 10:27:35,460 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/jina_scrape_website_tool/jina_scrape_website_tool.py (ext=.py, size=1756)
+2025-10-30 10:27:35,461 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/snowflake_search_tool_test.py (ext=.py, size=3162)
+2025-10-30 10:27:35,461 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/browserbase_load_tool/browserbase_load_tool.py
+2025-10-30 10:27:35,462 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_video_search_tool/README.md (ext=.md, size=2579)
+2025-10-30 10:27:35,463 - Knowledge - INFO - knowledge worker kw15 start
+2025-10-30 10:27:35,464 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/jina_scrape_website_tool/README.md
+2025-10-30 10:27:35,464 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2025-10-30 10:27:35,465 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/rag/rag_tool_test.py
+2025-10-30 10:27:35,466 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_docs_search_tool/code_docs_search_tool.py
+2025-10-30 10:27:35,466 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/browserbase_load_tool/README.md
+2025-10-30 10:27:35,467 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/jina_scrape_website_tool/README.md (ext=.md, size=1808)
+2025-10-30 10:27:35,468 - Knowledge - INFO - knowledge worker kw16 start
+2025-10-30 10:27:35,468 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2025-10-30 10:27:35,469 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/rag/rag_tool_test.py (ext=.py, size=1193)
+2025-10-30 10:27:35,470 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_docs_search_tool/code_docs_search_tool.py (ext=.py, size=1734)
+2025-10-30 10:27:35,471 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/browserbase_load_tool/README.md (ext=.md, size=1637)
+2025-10-30 10:27:35,471 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ai_mind_tool/ai_mind_tool.py
+2025-10-30 10:27:35,473 - Knowledge - INFO - knowledge worker kw17 start
+2025-10-30 10:27:35,473 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/test_code_interpreter_tool.py
+2025-10-30 10:27:35,473 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2025-10-30 10:27:35,474 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_docs_search_tool/README.md
+2025-10-30 10:27:35,474 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_scrape_website_tool/firecrawl_scrape_website_tool.py
+2025-10-30 10:27:35,475 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ai_mind_tool/README.md
+2025-10-30 10:27:35,477 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/test_code_interpreter_tool.py (ext=.py, size=2200)
+2025-10-30 10:27:35,478 - Knowledge - INFO - knowledge worker kw18 start
+2025-10-30 10:27:35,481 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2025-10-30 10:27:35,481 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_docs_search_tool/README.md (ext=.md, size=2312)
+2025-10-30 10:27:35,482 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_scrape_website_tool/README.md
+2025-10-30 10:27:35,483 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ai_mind_tool/README.md (ext=.md, size=2593)
+2025-10-30 10:27:35,483 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/selenium_scraping_tool_test.py
+2025-10-30 10:27:35,486 - Knowledge - INFO - knowledge worker kw19 start
+2025-10-30 10:27:35,486 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2025-10-30 10:27:35,487 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/selenium_scraping_tool/selenium_scraping_tool.py
+2025-10-30 10:27:35,488 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/csv_search_tool/csv_search_tool.py
+2025-10-30 10:27:35,488 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_scrape_website_tool/README.md (ext=.md, size=1521)
+2025-10-30 10:27:35,489 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/selenium_scraping_tool_test.py (ext=.py, size=3255)
+2025-10-30 10:27:35,490 - Knowledge - INFO - knowledge worker kw20 start
+2025-10-30 10:27:35,490 - Knowledge - INFO - Worker kw21 created using shared MongoDB connection pool
+2025-10-30 10:27:35,491 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/selenium_scraping_tool/README.md
+2025-10-30 10:27:35,491 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/csv_search_tool/csv_search_tool.py (ext=.py, size=1632)
+2025-10-30 10:27:35,492 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/__init__.py
+2025-10-30 10:27:35,492 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/it/tools/snowflake_search_tool_test.py
+2025-10-30 10:27:35,494 - Knowledge - INFO - knowledge worker kw21 start
+2025-10-30 10:27:35,494 - Knowledge - INFO - Worker kw22 created using shared MongoDB connection pool
+2025-10-30 10:27:35,495 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/selenium_scraping_tool/README.md (ext=.md, size=2277)
+2025-10-30 10:27:35,495 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/csv_search_tool/README.md
+2025-10-30 10:27:35,497 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pg_seach_tool/pg_search_tool.py
+2025-10-30 10:27:35,497 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/it/tools/snowflake_search_tool_test.py (ext=.py, size=7039)
+2025-10-30 10:27:35,498 - Knowledge - INFO - knowledge worker kw22 start
+2025-10-30 10:27:35,499 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/multion_tool.py
+2025-10-30 10:27:35,499 - Knowledge - INFO - Worker kw23 created using shared MongoDB connection pool
+2025-10-30 10:27:35,533 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/csv_search_tool/README.md (ext=.md, size=1880)
+2025-10-30 10:27:35,533 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pg_seach_tool/pg_search_tool.py (ext=.py, size=1394)
+2025-10-30 10:27:35,534 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/it/tools/conftest.py
+2025-10-30 10:27:35,536 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/README.md
+2025-10-30 10:27:35,537 - Knowledge - INFO - knowledge worker kw23 start
+2025-10-30 10:27:35,537 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ocr_tool/ocr_tool.py
+2025-10-30 10:27:35,538 - Knowledge - INFO - Worker kw24 created using shared MongoDB connection pool
+2025-10-30 10:27:35,539 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pg_seach_tool/README.md
+2025-10-30 10:27:35,540 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/README.md (ext=.md, size=2367)
+2025-10-30 10:27:35,541 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/it/tools/conftest.py (ext=.py, size=600)
+2025-10-30 10:27:35,542 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ocr_tool/README.md
+2025-10-30 10:27:35,543 - Knowledge - INFO - knowledge worker kw24 start
+2025-10-30 10:27:35,544 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/example.py
+2025-10-30 10:27:35,544 - Knowledge - INFO - Worker kw25 created using shared MongoDB connection pool
+2025-10-30 10:27:35,545 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pg_seach_tool/README.md (ext=.md, size=2255)
+2025-10-30 10:27:35,546 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/conftest.py
+2025-10-30 10:27:35,548 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ocr_tool/README.md (ext=.md, size=1343)
+2025-10-30 10:27:35,548 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/example.py (ext=.py, size=656)
+2025-10-30 10:27:35,551 - Knowledge - INFO - knowledge worker kw25 start
+2025-10-30 10:27:35,551 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_search_tool/directory_search_tool.py
+2025-10-30 10:27:35,552 - Knowledge - INFO - Worker kw26 created using shared MongoDB connection pool
+2025-10-30 10:27:35,553 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/conftest.py (ext=.py, size=506)
+2025-10-30 10:27:35,554 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_search_tool/firecrawl_search_tool.py
+2025-10-30 10:27:35,555 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_website_tool/scrape_website_tool.py
+2025-10-30 10:27:35,557 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_search_tool/directory_search_tool.py (ext=.py, size=1791)
+2025-10-30 10:27:35,557 - Knowledge - INFO - knowledge worker kw26 start
+2025-10-30 10:27:35,557 - Knowledge - INFO - Worker kw27 created using shared MongoDB connection pool
+2025-10-30 10:27:35,558 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/pdf_embedchain_adapter.py
+2025-10-30 10:27:35,559 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_search_tool/README.md
+2025-10-30 10:27:35,559 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_website_tool/README.md
+2025-10-30 10:27:35,560 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_search_tool/README.md
+2025-10-30 10:27:35,562 - Knowledge - INFO - knowledge worker kw27 start
+2025-10-30 10:27:35,562 - Knowledge - INFO - Worker kw28 created using shared MongoDB connection pool
+2025-10-30 10:27:35,563 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/pdf_embedchain_adapter.py (ext=.py, size=865)
+2025-10-30 10:27:35,564 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_search_tool/README.md (ext=.md, size=1342)
+2025-10-30 10:27:35,565 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_website_tool/README.md (ext=.md, size=953)
+2025-10-30 10:27:35,565 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_search_tool/README.md (ext=.md, size=2062)
+2025-10-30 10:27:35,566 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/lancedb_adapter.py
+2025-10-30 10:27:35,567 - Knowledge - INFO - knowledge worker kw28 start
+2025-10-30 10:27:35,567 - Knowledge - INFO - Worker kw29 created using shared MongoDB connection pool
+2025-10-30 10:27:35,567 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_base_tool.py
+2025-10-30 10:27:35,568 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_read_tool/directory_read_tool.py
+2025-10-30 10:27:35,569 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_channel_search_tool/youtube_channel_search_tool.py
+2025-10-30 10:27:35,570 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_channel_search_tool/README.md
+2025-10-30 10:27:35,571 - Knowledge - INFO - knowledge worker kw29 start
+2025-10-30 10:27:35,571 - Knowledge - INFO - Worker kw30 created using shared MongoDB connection pool
+2025-10-30 10:27:35,572 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_read_tool/directory_read_tool.py (ext=.py, size=1549)
+2025-10-30 10:27:35,572 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_base_tool.py (ext=.py, size=1684)
+2025-10-30 10:27:35,573 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/lancedb_adapter.py (ext=.py, size=1698)
+2025-10-30 10:27:35,573 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_channel_search_tool/README.md (ext=.md, size=2361)
+2025-10-30 10:27:35,574 - Knowledge - INFO - knowledge worker kw30 start
+2025-10-30 10:27:35,575 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_read_tool/README.md
+2025-10-30 10:27:35,576 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_google_search_tool.py
+2025-10-30 10:27:35,576 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/embedchain_adapter.py
+2025-10-30 10:27:35,577 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/dalle_tool/dalle_tool.py
+2025-10-30 10:27:35,579 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_read_tool/README.md (ext=.md, size=2259)
+2025-10-30 10:27:35,579 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_google_search_tool.py (ext=.py, size=1686)
+2025-10-30 10:27:35,580 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/embedchain_adapter.py (ext=.py, size=616)
+2025-10-30 10:27:35,581 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/dalle_tool/dalle_tool.py (ext=.py, size=1206)
+2025-10-30 10:27:35,582 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/xml_search_tool/xml_search_tool.py
+2025-10-30 10:27:35,582 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/README.md
+2025-10-30 10:27:35,583 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapfly_scrape_website_tool/README.md
+2025-10-30 10:27:35,584 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/dalle_tool/README.MD
+2025-10-30 10:27:35,586 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/xml_search_tool/xml_search_tool.py (ext=.py, size=1632)
+2025-10-30 10:27:35,589 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/README.md (ext=.md, size=872)
+2025-10-30 10:27:35,594 - Knowledge - INFO - Worker kw3 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/xml_search_tool/README.md
+2025-10-30 10:27:35,595 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapfly_scrape_website_tool/README.md (ext=.md, size=2041)
+2025-10-30 10:27:35,595 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_google_shopping_tool.py
+2025-10-30 10:27:35,596 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/dalle_tool/README.MD (ext=.md, size=1266)
+2025-10-30 10:27:35,631 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapfly_scrape_website_tool/scrapfly_scrape_website_tool.py
+2025-10-30 10:27:35,631 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/xml_search_tool/README.md (ext=.md, size=2259)
+2025-10-30 10:27:35,633 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_google_shopping_tool.py (ext=.py, size=1716)
+2025-10-30 10:27:35,633 - Knowledge - INFO - Worker kw4 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/__init__.py
+2025-10-30 10:27:35,634 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/docx_search_tool/README.md
+2025-10-30 10:27:35,635 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mdx_seach_tool/mdx_search_tool.py
+2025-10-30 10:27:35,636 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/__init__.py (ext=.py, size=1344)
+2025-10-30 10:27:35,638 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/docx_search_tool/README.md (ext=.md, size=2000)
+2025-10-30 10:27:35,638 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mdx_seach_tool/mdx_search_tool.py (ext=.py, size=1632)
+2025-10-30 10:27:35,639 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/docx_search_tool/docx_search_tool.py
+2025-10-30 10:27:35,639 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mdx_seach_tool/README.md
+2025-10-30 10:27:35,641 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mdx_seach_tool/README.md (ext=.md, size=1981)
+2025-10-30 10:27:35,641 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_local_evaluator_tool.py
+2025-10-30 10:27:35,642 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_writer_tool/file_writer_tool.py
+2025-10-30 10:27:35,646 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_predefined_criteria_eval_tool.py
+2025-10-30 10:27:35,648 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_writer_tool/file_writer_tool.py (ext=.py, size=1902)
+2025-10-30 10:27:35,648 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_writer_tool/README.md
+2025-10-30 10:27:35,650 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/example.py
+2025-10-30 10:27:35,650 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_writer_tool/README.md (ext=.md, size=1623)
+2025-10-30 10:27:35,651 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/example.py (ext=.py, size=1995)
+2025-10-30 10:27:35,652 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/github_search_tool/github_search_tool.py
+2025-10-30 10:27:35,652 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/__init__.py
+2025-10-30 10:27:35,653 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/github_search_tool/README.md
+2025-10-30 10:27:35,654 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/__init__.py (ext=.py, size=206)
+2025-10-30 10:27:35,655 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/github_search_tool/README.md (ext=.md, size=2938)
+2025-10-30 10:27:35,655 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_eval_tool.py
+2025-10-30 10:27:35,656 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/vision_tool/vision_tool.py
+2025-10-30 10:27:35,657 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_read_tool/README.md
+2025-10-30 10:27:35,657 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/vision_tool/README.md
+2025-10-30 10:27:35,658 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_read_tool/README.md (ext=.md, size=1264)
+2025-10-30 10:27:35,659 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/vision_tool/README.md (ext=.md, size=740)
+2025-10-30 10:27:35,659 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_read_tool/file_read_tool.py
+2025-10-30 10:27:35,660 - Knowledge - INFO - Worker kw2 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_news_search_tool.py
+2025-10-30 10:27:35,660 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/website_search/website_search_tool.py
+2025-10-30 10:27:35,662 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/website_search/website_search_tool.py (ext=.py, size=1724)
+2025-10-30 10:27:35,662 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/website_search/README.md
+2025-10-30 10:27:35,663 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/website_search/README.md (ext=.md, size=2204)
+2025-10-30 10:27:35,663 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/hyperbrowser_load_tool/README.md
+2025-10-30 10:27:35,664 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/hyperbrowser_load_tool/README.md (ext=.md, size=2132)
+2025-10-30 10:27:35,667 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/hyperbrowser_load_tool/hyperbrowser_load_tool.py
+2025-10-30 10:27:35,670 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mysql_search_tool/README.md
+2025-10-30 10:27:35,681 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mysql_search_tool/README.md (ext=.md, size=2249)
+2025-10-30 10:27:35,735 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mysql_search_tool/mysql_search_tool.py
+2025-10-30 10:27:35,751 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mysql_search_tool/mysql_search_tool.py (ext=.py, size=1384)
+2025-10-30 10:27:35,753 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/spider_tool/README.md
+2025-10-30 10:27:35,756 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/spider_tool/README.md (ext=.md, size=4647)
+2025-10-30 10:27:35,758 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/spider_tool/spider_tool.py
+2025-10-30 10:27:35,767 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serper_dev_tool/README.md
+2025-10-30 10:27:35,770 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serper_dev_tool/README.md (ext=.md, size=1596)
+2025-10-30 10:27:35,771 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serper_dev_tool/serper_dev_tool.py
+2025-10-30 10:27:35,773 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/nl2sql/nl2sql_tool.py
+2025-10-30 10:27:35,785 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/nl2sql/README.md
+2025-10-30 10:27:35,787 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/nl2sql/README.md (ext=.md, size=2959)
+2025-10-30 10:27:35,787 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/README.md
+2025-10-30 10:27:35,789 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/README.md (ext=.md, size=4087)
+2025-10-30 10:27:35,789 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/snowflake_search_tool.py
+2025-10-30 10:27:35,791 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/__init__.py
+2025-10-30 10:27:35,837 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/__init__.py (ext=.py, size=212)
+2025-10-30 10:27:35,840 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/llamaindex_tool/README.md
+2025-10-30 10:27:35,844 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/llamaindex_tool/README.md (ext=.md, size=1841)
+2025-10-30 10:27:35,847 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/llamaindex_tool/llamaindex_tool.py
+2025-10-30 10:27:35,857 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_element_from_website/scrape_element_from_website.py
+2025-10-30 10:27:35,857 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/json_search_tool/README.md
+2025-10-30 10:27:35,859 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/json_search_tool/README.md (ext=.md, size=2151)
+2025-10-30 10:27:35,862 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/json_search_tool/json_search_tool.py
+2025-10-30 10:27:35,866 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/json_search_tool/json_search_tool.py (ext=.py, size=1688)
+2025-10-30 10:27:35,867 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/stagehand_extract_tool.py
+2025-10-30 10:27:35,872 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/stagehand_tool.py
+2025-10-30 10:27:35,874 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/__init__.py
+2025-10-30 10:27:35,875 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/__init__.py (ext=.py, size=123)
+2025-10-30 10:27:35,875 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_search_tool/README.md
+2025-10-30 10:27:35,876 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_search_tool/README.md (ext=.md, size=1911)
+2025-10-30 10:27:35,877 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_search_tool/pdf_search_tool.py
+2025-10-30 10:27:35,878 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/txt_search_tool/txt_search_tool.py
+2025-10-30 10:27:35,879 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/txt_search_tool/txt_search_tool.py (ext=.py, size=1638)
+2025-10-30 10:27:35,879 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/txt_search_tool/README.md
+2025-10-30 10:27:35,880 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/txt_search_tool/README.md (ext=.md, size=2315)
+2025-10-30 10:27:35,881 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/brave_search_tool/brave_search_tool.py
+2025-10-30 10:27:35,886 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/brave_search_tool/README.md
+2025-10-30 10:27:35,932 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/brave_search_tool/README.md (ext=.md, size=1585)
+2025-10-30 10:27:35,940 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapegraph_scrape_tool/scrapegraph_scrape_tool.py
+2025-10-30 10:27:35,947 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapegraph_scrape_tool/README.md
+2025-10-30 10:27:35,952 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapegraph_scrape_tool/README.md (ext=.md, size=2786)
+2025-10-30 10:27:35,953 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/rag/rag_tool.py
+2025-10-30 10:27:35,968 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/rag/rag_tool.py (ext=.py, size=1898)
+2025-10-30 10:27:35,970 - Knowledge - INFO - Worker kw1 processing /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/rag/README.md
+2025-10-30 10:27:35,973 - Knowledge - INFO - Fast-tracked /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/rag/README.md (ext=.md, size=1908)
+2025-10-30 10:27:49,429 - Knowledge - INFO - [LLM_CALL] Completed: serply_web_search_tool.py:chunk1, Duration: 13676ms, PromptTokens: 2320, CompletionTokens: 360, Cost: $0.00000
+2025-10-30 10:27:49,432 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_web_search_tool.py
+2025-10-30 10:27:50,567 - Knowledge - INFO - [LLM_CALL] Completed: scrape_website_tool.py:chunk1, Duration: 14635ms, PromptTokens: 4310, CompletionTokens: 765, Cost: $0.00000
+2025-10-30 10:27:50,568 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_website_tool/scrape_website_tool.py
+2025-10-30 10:27:51,250 - Knowledge - INFO - [LLM_CALL] Completed: serply_job_search_tool.py:chunk1, Duration: 15610ms, PromptTokens: 6228, CompletionTokens: 1151, Cost: $0.00000
+2025-10-30 10:27:51,251 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_job_search_tool.py
+2025-10-30 10:27:54,037 - Knowledge - INFO - [LLM_CALL] Completed: multion_tool.py:chunk1, Duration: 18165ms, PromptTokens: 7994, CompletionTokens: 1502, Cost: $0.00000
+2025-10-30 10:27:54,067 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/multion_tool.py
+2025-10-30 10:27:56,077 - Knowledge - INFO - [LLM_CALL] Completed: serply_scholar_search_tool.py:chunk1, Duration: 20300ms, PromptTokens: 10152, CompletionTokens: 1884, Cost: $0.00000
+2025-10-30 10:27:56,097 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_scholar_search_tool.py
+2025-10-30 10:27:56,438 - Knowledge - INFO - [LLM_CALL] Completed: firecrawl_scrape_website_tool.py:chunk1, Duration: 20565ms, PromptTokens: 12070, CompletionTokens: 2250, Cost: $0.00000
+2025-10-30 10:27:56,480 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_scrape_website_tool/firecrawl_scrape_website_tool.py
+2025-10-30 10:27:58,745 - Knowledge - INFO - [LLM_CALL] Completed: youtube_channel_search_tool.py:chunk1, Duration: 22772ms, PromptTokens: 13746, CompletionTokens: 2732, Cost: $0.00000
+2025-10-30 10:27:58,755 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_channel_search_tool/youtube_channel_search_tool.py
+2025-10-30 10:27:59,484 - Knowledge - INFO - [LLM_CALL] Completed: browserbase_load_tool.py:chunk1, Duration: 23643ms, PromptTokens: 15462, CompletionTokens: 3074, Cost: $0.00000
+2025-10-30 10:27:59,512 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/browserbase_load_tool/browserbase_load_tool.py
+2025-10-30 10:28:03,695 - Knowledge - INFO - [LLM_CALL] Completed: selenium_scraping_tool.py:chunk1, Duration: 27848ms, PromptTokens: 18714, CompletionTokens: 3767, Cost: $0.00000
+2025-10-30 10:28:03,707 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/selenium_scraping_tool/selenium_scraping_tool.py
+2025-10-30 10:28:05,389 - Knowledge - INFO - [LLM_CALL] Completed: github_search_tool.py:chunk1, Duration: 29348ms, PromptTokens: 20622, CompletionTokens: 4213, Cost: $0.00000
+2025-10-30 10:28:05,397 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/github_search_tool/github_search_tool.py
+2025-10-30 10:28:07,863 - Knowledge - INFO - [LLM_CALL] Completed: firecrawl_crawl_website_tool.py:chunk1, Duration: 32108ms, PromptTokens: 22712, CompletionTokens: 4599, Cost: $0.00000
+2025-10-30 10:28:07,868 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_crawl_website_tool/firecrawl_crawl_website_tool.py
+2025-10-30 10:28:13,631 - Knowledge - INFO - [LLM_CALL] Completed: __init__.py:chunk1, Duration: 37681ms, PromptTokens: 25270, CompletionTokens: 5816, Cost: $0.00000
+2025-10-30 10:28:13,638 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/__init__.py
+2025-10-30 10:28:13,832 - Knowledge - INFO - [LLM_CALL] Completed: vector_search.py:chunk1, Duration: 38083ms, PromptTokens: 27754, CompletionTokens: 6298, Cost: $0.00000
+2025-10-30 10:28:13,833 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/weaviate_tool/vector_search.py
+2025-10-30 10:28:14,413 - Knowledge - INFO - [LLM_CALL] Completed: code_interpreter_tool.py:chunk1, Duration: 38641ms, PromptTokens: 30626, CompletionTokens: 6983, Cost: $0.00000
+2025-10-30 10:28:14,425 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_interpreter_tool/code_interpreter_tool.py
+2025-10-30 10:28:14,634 - Knowledge - INFO - [LLM_CALL] Completed: serply_news_search_tool.py:chunk1, Duration: 38501ms, PromptTokens: 32712, CompletionTokens: 7317, Cost: $0.00000
+2025-10-30 10:28:14,634 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_news_search_tool.py
+2025-10-30 10:28:15,051 - Knowledge - INFO - [LLM_CALL] Completed: linkup_search_tool.py:chunk1, Duration: 39403ms, PromptTokens: 34542, CompletionTokens: 7642, Cost: $0.00000
+2025-10-30 10:28:15,057 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/linkup/linkup_search_tool.py
+2025-10-30 10:28:15,270 - Knowledge - INFO - Processing batch of 20 files
+2025-10-30 10:28:15,281 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_job_search_tool.py
+2025-10-30 10:28:15,312 - Knowledge - INFO - [LLM_CALL] Completed: firecrawl_search_tool.py:chunk1, Duration: 39342ms, PromptTokens: 37092, CompletionTokens: 8024, Cost: $0.00000
+2025-10-30 10:28:15,314 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_search_tool/firecrawl_search_tool.py
+2025-10-30 10:28:15,830 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_webpage_to_markdown_tool.py
+2025-10-30 10:28:16,033 - Knowledge - INFO - [LLM_CALL] Completed: pdf_text_writing_tool.py:chunk1, Duration: 40179ms, PromptTokens: 39396, CompletionTokens: 8514, Cost: $0.00000
+2025-10-30 10:28:16,039 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_text_writing_tool/pdf_text_writing_tool.py
+2025-10-30 10:28:16,148 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_web_search_tool.py
+2025-10-30 10:28:16,379 - Knowledge - INFO - [LLM_CALL] Completed: vision_tool.py:chunk1, Duration: 40313ms, PromptTokens: 41396, CompletionTokens: 8903, Cost: $0.00000
+2025-10-30 10:28:16,382 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/vision_tool/vision_tool.py
+2025-10-30 10:28:16,577 - Knowledge - INFO - [LLM_CALL] Completed: ocr_tool.py:chunk1, Duration: 40625ms, PromptTokens: 43926, CompletionTokens: 9252, Cost: $0.00000
+2025-10-30 10:28:16,578 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ocr_tool/ocr_tool.py
+2025-10-30 10:28:16,581 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/README.md
+2025-10-30 10:28:17,106 - Knowledge - INFO - [LLM_CALL] Completed: composio_tool.py:chunk1, Duration: 41435ms, PromptTokens: 46342, CompletionTokens: 9783, Cost: $0.00000
+2025-10-30 10:28:17,107 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/composio_tool/composio_tool.py
+2025-10-30 10:28:17,430 - Knowledge - INFO - [LLM_CALL] Completed: ai_mind_tool.py:chunk1, Duration: 41546ms, PromptTokens: 48544, CompletionTokens: 10287, Cost: $0.00000
+2025-10-30 10:28:17,433 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ai_mind_tool/ai_mind_tool.py
+2025-10-30 10:28:17,896 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_scholar_search_tool.py
+2025-10-30 10:28:17,933 - Knowledge - INFO - [LLM_CALL] Completed: exa_search_tool.py:chunk1, Duration: 42143ms, PromptTokens: 50628, CompletionTokens: 10668, Cost: $0.00000
+2025-10-30 10:28:17,934 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/exa_tools/exa_search_tool.py
+2025-10-30 10:28:17,964 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_video_search_tool/youtube_video_search_tool.py
+2025-10-30 10:28:17,994 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_video_search_tool/README.md
+2025-10-30 10:28:18,039 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_docs_search_tool/code_docs_search_tool.py
+2025-10-30 10:28:18,054 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_docs_search_tool/README.md
+2025-10-30 10:28:18,080 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/selenium_scraping_tool/selenium_scraping_tool.py
+2025-10-30 10:28:18,093 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/selenium_scraping_tool/README.md
+2025-10-30 10:28:18,096 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/multion_tool.py
+2025-10-30 10:28:18,146 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/README.md
+2025-10-30 10:28:18,152 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/multion_tool/example.py
+2025-10-30 10:28:18,154 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_website_tool/scrape_website_tool.py
+2025-10-30 10:28:18,158 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_website_tool/README.md
+2025-10-30 10:28:18,161 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_read_tool/directory_read_tool.py
+2025-10-30 10:28:18,432 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_read_tool/README.md
+2025-10-30 10:28:18,662 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/xml_search_tool/xml_search_tool.py
+2025-10-30 10:28:19,133 - Knowledge - INFO - [LLM_CALL] Completed: patronus_predefined_criteria_eval_tool.py:chunk1, Duration: 42975ms, PromptTokens: 53090, CompletionTokens: 11082, Cost: $0.00000
+2025-10-30 10:28:19,134 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_predefined_criteria_eval_tool.py
+2025-10-30 10:28:19,614 - Knowledge - INFO - [LLM_CALL] Completed: scrape_element_from_website.py:chunk1, Duration: 43169ms, PromptTokens: 55210, CompletionTokens: 11491, Cost: $0.00000
+2025-10-30 10:28:19,615 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_element_from_website/scrape_element_from_website.py
+2025-10-30 10:28:20,829 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/xml_search_tool/README.md
+2025-10-30 10:28:21,051 - Knowledge - INFO - [LLM_CALL] Completed: nl2sql_tool.py:chunk1, Duration: 44686ms, PromptTokens: 57090, CompletionTokens: 11967, Cost: $0.00000
+2025-10-30 10:28:21,053 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/nl2sql/nl2sql_tool.py
+2025-10-30 10:28:21,273 - Knowledge - INFO - [LLM_CALL] Completed: file_read_tool.py:chunk1, Duration: 45015ms, PromptTokens: 59188, CompletionTokens: 12281, Cost: $0.00000
+2025-10-30 10:28:21,274 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_read_tool/file_read_tool.py
+2025-10-30 10:28:22,766 - Knowledge - INFO - [LLM_CALL] Completed: patronus_eval_tool.py:chunk1, Duration: 46526ms, PromptTokens: 62198, CompletionTokens: 12728, Cost: $0.00000
+2025-10-30 10:28:22,767 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_eval_tool.py
+2025-10-30 10:28:23,292 - Knowledge - INFO - [LLM_CALL] Completed: spider_tool.py:chunk1, Duration: 46994ms, PromptTokens: 65898, CompletionTokens: 13153, Cost: $0.00000
+2025-10-30 10:28:23,294 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/spider_tool/spider_tool.py
+2025-10-30 10:28:24,399 - Knowledge - INFO - [LLM_CALL] Completed: llamaindex_tool.py:chunk1, Duration: 48001ms, PromptTokens: 67878, CompletionTokens: 13594, Cost: $0.00000
+2025-10-30 10:28:24,401 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/llamaindex_tool/llamaindex_tool.py
+2025-10-30 10:28:24,835 - Knowledge - INFO - Processing batch of 20 files
+2025-10-30 10:28:24,837 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/linkup/linkup_search_tool.py
+2025-10-30 10:28:26,036 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/linkup/README.md
+2025-10-30 10:28:27,607 - Knowledge - INFO - [LLM_CALL] Completed: brave_search_tool.py:chunk1, Duration: 51060ms, PromptTokens: 70362, CompletionTokens: 14047, Cost: $0.00000
+2025-10-30 10:28:27,629 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/brave_search_tool/brave_search_tool.py
+2025-10-30 10:28:28,099 - Knowledge - INFO - [LLM_CALL] Completed: stagehand_extract_tool.py:chunk1, Duration: 51639ms, PromptTokens: 74030, CompletionTokens: 14418, Cost: $0.00000
+2025-10-30 10:28:28,103 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/stagehand_extract_tool.py
+2025-10-30 10:28:28,564 - Knowledge - INFO - [LLM_CALL] Completed: scrapfly_scrape_website_tool.py:chunk1, Duration: 52522ms, PromptTokens: 75926, CompletionTokens: 14811, Cost: $0.00000
+2025-10-30 10:28:28,567 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapfly_scrape_website_tool/scrapfly_scrape_website_tool.py
+2025-10-30 10:28:28,574 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/weaviate_tool/README.md
+2025-10-30 10:28:29,068 - Knowledge - INFO - [LLM_CALL] Completed: patronus_local_evaluator_tool.py:chunk1, Duration: 52936ms, PromptTokens: 78458, CompletionTokens: 15180, Cost: $0.00000
+2025-10-30 10:28:29,131 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_local_evaluator_tool.py
+2025-10-30 10:28:29,431 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/weaviate_tool/vector_search.py
+2025-10-30 10:28:30,849 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_interpreter_tool/code_interpreter_tool.py
+2025-10-30 10:28:30,936 - Knowledge - INFO - [LLM_CALL] Completed: hyperbrowser_load_tool.py:chunk1, Duration: 54660ms, PromptTokens: 81302, CompletionTokens: 15751, Cost: $0.00000
+2025-10-30 10:28:30,938 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/hyperbrowser_load_tool/hyperbrowser_load_tool.py
+2025-10-30 10:28:31,310 - Knowledge - INFO - [LLM_CALL] Completed: docx_search_tool.py:chunk1, Duration: 55247ms, PromptTokens: 83076, CompletionTokens: 16312, Cost: $0.00000
+2025-10-30 10:28:31,312 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/docx_search_tool/docx_search_tool.py
+2025-10-30 10:28:31,496 - Knowledge - INFO - [LLM_CALL] Completed: stagehand_tool.py:chunk1, Duration: 55009ms, PromptTokens: 88068, CompletionTokens: 16857, Cost: $0.00000
+2025-10-30 10:28:31,498 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/stagehand_tool.py
+2025-10-30 10:28:31,774 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/code_interpreter_tool/README.md
+2025-10-30 10:28:31,855 - Knowledge - INFO - [LLM_CALL] Completed: scrapegraph_scrape_tool.py:chunk1, Duration: 55295ms, PromptTokens: 91314, CompletionTokens: 17445, Cost: $0.00000
+2025-10-30 10:28:31,856 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapegraph_scrape_tool/scrapegraph_scrape_tool.py
+2025-10-30 10:28:32,003 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/browserbase_load_tool/browserbase_load_tool.py
+2025-10-30 10:28:32,089 - Knowledge - INFO - [LLM_CALL] Completed: pdf_search_tool.py:chunk1, Duration: 55586ms, PromptTokens: 93002, CompletionTokens: 17950, Cost: $0.00000
+2025-10-30 10:28:32,091 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_search_tool/pdf_search_tool.py
+2025-10-30 10:28:32,154 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/browserbase_load_tool/README.md
+2025-10-30 10:28:32,684 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_scrape_website_tool/firecrawl_scrape_website_tool.py
+2025-10-30 10:28:32,754 - Knowledge - INFO - [LLM_CALL] Completed: serper_dev_tool.py:chunk1, Duration: 56403ms, PromptTokens: 97368, CompletionTokens: 18641, Cost: $0.00000
+2025-10-30 10:28:32,756 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serper_dev_tool/serper_dev_tool.py
+2025-10-30 10:28:33,293 - Knowledge - INFO - [LLM_CALL] Completed: snowflake_search_tool.py:chunk1, Duration: 56910ms, PromptTokens: 102102, CompletionTokens: 19334, Cost: $0.00000
+2025-10-30 10:28:33,296 - Knowledge - INFO - done ingest for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/snowflake_search_tool.py
+2025-10-30 10:28:33,382 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_scrape_website_tool/README.md
+2025-10-30 10:28:33,461 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/__init__.py
+2025-10-30 10:28:33,554 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pg_seach_tool/pg_search_tool.py
+2025-10-30 10:28:33,564 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pg_seach_tool/README.md
+2025-10-30 10:28:33,566 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_search_tool/directory_search_tool.py
+2025-10-30 10:28:33,567 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/directory_search_tool/README.md
+2025-10-30 10:28:33,570 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_channel_search_tool/youtube_channel_search_tool.py
+2025-10-30 10:28:33,571 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/youtube_channel_search_tool/README.md
+2025-10-30 10:28:33,573 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/dalle_tool/dalle_tool.py
+2025-10-30 10:28:33,576 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/dalle_tool/README.MD
+2025-10-30 10:28:33,674 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/__init__.py
+2025-10-30 10:28:33,697 - Knowledge - INFO - Processing batch of 30 files
+2025-10-30 10:28:33,698 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/composio_tool/composio_tool.py
+2025-10-30 10:28:33,853 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/composio_tool/README.md
+2025-10-30 10:28:33,949 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_crawl_website_tool/firecrawl_crawl_website_tool.py
+2025-10-30 10:28:34,049 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_crawl_website_tool/README.md
+2025-10-30 10:28:34,051 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/exa_tools/README.md
+2025-10-30 10:28:34,052 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/exa_tools/exa_search_tool.py
+2025-10-30 10:28:34,150 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_text_writing_tool/pdf_text_writing_tool.py
+2025-10-30 10:28:34,258 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/jina_scrape_website_tool/jina_scrape_website_tool.py
+2025-10-30 10:28:34,260 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/jina_scrape_website_tool/README.md
+2025-10-30 10:28:34,473 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ai_mind_tool/ai_mind_tool.py
+2025-10-30 10:28:34,571 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ai_mind_tool/README.md
+2025-10-30 10:28:34,673 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/csv_search_tool/csv_search_tool.py
+2025-10-30 10:28:34,675 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/csv_search_tool/README.md
+2025-10-30 10:28:34,774 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ocr_tool/ocr_tool.py
+2025-10-30 10:28:34,776 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/ocr_tool/README.md
+2025-10-30 10:28:34,872 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_search_tool/firecrawl_search_tool.py
+2025-10-30 10:28:35,243 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/firecrawl_search_tool/README.md
+2025-10-30 10:28:35,450 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_base_tool.py
+2025-10-30 10:28:35,745 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_google_search_tool.py
+2025-10-30 10:28:35,947 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/README.md
+2025-10-30 10:28:35,949 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 271, Duration: 0ms
+2025-10-30 10:28:35,950 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1ms
+2025-10-30 10:28:35,951 - Knowledge - INFO - Progress: 67.7% | Files: 88/130 | Rate: 1.41 files/sec | Queue: 0
+2025-10-30 10:28:35,951 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serpapi_tool/serpapi_google_shopping_tool.py
+2025-10-30 10:28:35,955 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mdx_seach_tool/mdx_search_tool.py
+2025-10-30 10:28:35,956 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mdx_seach_tool/README.md
+2025-10-30 10:28:35,958 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_writer_tool/file_writer_tool.py
+2025-10-30 10:28:35,961 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_writer_tool/README.md
+2025-10-30 10:28:35,963 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/github_search_tool/github_search_tool.py
+2025-10-30 10:28:35,966 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/github_search_tool/README.md
+2025-10-30 10:28:36,035 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/vision_tool/vision_tool.py
+2025-10-30 10:28:36,037 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/vision_tool/README.md
+2025-10-30 10:28:36,038 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serply_api_tool/serply_news_search_tool.py
+2025-10-30 10:28:38,450 - Knowledge - INFO - Processing batch of 60 files
+2025-10-30 10:28:38,451 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/pyproject.toml
+2025-10-30 10:28:38,454 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/README.md
+2025-10-30 10:28:38,456 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/spider_tool_test.py
+2025-10-30 10:28:38,458 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/file_read_tool_test.py
+2025-10-30 10:28:38,459 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/base_tool_test.py
+2025-10-30 10:28:38,460 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/brave_search_tool_test.py
+2025-10-30 10:28:38,578 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/snowflake_search_tool_test.py
+2025-10-30 10:28:38,581 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/rag/rag_tool_test.py
+2025-10-30 10:28:38,583 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/test_code_interpreter_tool.py
+2025-10-30 10:28:38,633 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/tools/selenium_scraping_tool_test.py
+2025-10-30 10:28:38,635 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/it/tools/snowflake_search_tool_test.py
+2025-10-30 10:28:38,638 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/it/tools/conftest.py
+2025-10-30 10:28:38,640 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/tests/conftest.py
+2025-10-30 10:28:38,643 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/pdf_embedchain_adapter.py
+2025-10-30 10:28:38,757 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/lancedb_adapter.py
+2025-10-30 10:28:38,759 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/adapters/embedchain_adapter.py
+2025-10-30 10:28:38,761 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapfly_scrape_website_tool/README.md
+2025-10-30 10:28:38,763 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapfly_scrape_website_tool/scrapfly_scrape_website_tool.py
+2025-10-30 10:28:38,770 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/docx_search_tool/README.md
+2025-10-30 10:28:38,776 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/docx_search_tool/docx_search_tool.py
+2025-10-30 10:28:38,831 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_local_evaluator_tool.py
+2025-10-30 10:28:38,834 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_predefined_criteria_eval_tool.py
+2025-10-30 10:28:38,835 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/example.py
+2025-10-30 10:28:38,840 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/__init__.py
+2025-10-30 10:28:38,842 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/patronus_eval_tool/patronus_eval_tool.py
+2025-10-30 10:28:38,845 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_read_tool/README.md
+2025-10-30 10:28:38,847 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/file_read_tool/file_read_tool.py
+2025-10-30 10:28:38,957 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/website_search/website_search_tool.py
+2025-10-30 10:28:38,961 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/website_search/README.md
+2025-10-30 10:28:38,962 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/hyperbrowser_load_tool/README.md
+2025-10-30 10:28:38,966 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/hyperbrowser_load_tool/hyperbrowser_load_tool.py
+2025-10-30 10:28:38,972 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mysql_search_tool/README.md
+2025-10-30 10:28:39,033 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/mysql_search_tool/mysql_search_tool.py
+2025-10-30 10:28:39,034 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/spider_tool/README.md
+2025-10-30 10:28:39,036 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/spider_tool/spider_tool.py
+2025-10-30 10:28:39,153 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serper_dev_tool/README.md
+2025-10-30 10:28:39,157 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/serper_dev_tool/serper_dev_tool.py
+2025-10-30 10:28:39,163 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/nl2sql/nl2sql_tool.py
+2025-10-30 10:28:39,166 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/nl2sql/README.md
+2025-10-30 10:28:39,291 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/README.md
+2025-10-30 10:28:39,294 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/snowflake_search_tool.py
+2025-10-30 10:28:39,341 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/snowflake_search_tool/__init__.py
+2025-10-30 10:28:39,346 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/llamaindex_tool/README.md
+2025-10-30 10:28:39,348 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/llamaindex_tool/llamaindex_tool.py
+2025-10-30 10:28:39,350 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrape_element_from_website/scrape_element_from_website.py
+2025-10-30 10:28:39,471 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/json_search_tool/README.md
+2025-10-30 10:28:39,479 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/json_search_tool/json_search_tool.py
+2025-10-30 10:28:39,532 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/stagehand_extract_tool.py
+2025-10-30 10:28:39,536 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/stagehand_tool.py
+2025-10-30 10:28:39,542 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/stagehand_tool/__init__.py
+2025-10-30 10:28:39,651 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_search_tool/README.md
+2025-10-30 10:28:39,653 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/pdf_search_tool/pdf_search_tool.py
+2025-10-30 10:28:39,656 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/txt_search_tool/txt_search_tool.py
+2025-10-30 10:28:39,658 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/txt_search_tool/README.md
+2025-10-30 10:28:39,663 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/brave_search_tool/brave_search_tool.py
+2025-10-30 10:28:39,665 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/brave_search_tool/README.md
+2025-10-30 10:28:39,667 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapegraph_scrape_tool/scrapegraph_scrape_tool.py
+2025-10-30 10:28:39,734 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/scrapegraph_scrape_tool/README.md
+2025-10-30 10:28:39,845 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/rag/rag_tool.py
+2025-10-30 10:28:39,849 - Knowledge - INFO - process ingested knowledge for /app/data/T0002/37509/b6789kj/crewAI-tools-37509/crewai_tools/tools/rag/README.md
+2025-10-30 10:28:48,629 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 274, Duration: 0ms
+2025-10-30 10:28:48,632 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 3ms
+2025-10-30 10:28:48,632 - Knowledge - INFO - Progress: 100.0% | Files: 130/130 | Rate: 1.73 files/sec | Queue: 0
+2025-10-30 10:28:48,635 - Knowledge - INFO - Knowledge creation complete
+2025-10-30 10:28:48,636 - Knowledge - INFO - ==================================================
+2025-10-30 10:28:48,637 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-10-30 10:28:48,637 - Knowledge - INFO - ==================================================
+2025-10-30 10:28:48,637 - Knowledge - INFO - Total processing time: 75.02 seconds (1.25 minutes)
+2025-10-30 10:28:48,638 - Knowledge - INFO - Files processed: 0
+2025-10-30 10:28:48,638 - Knowledge - INFO - Processing rate: 0.00 files/second
+2025-10-30 10:28:48,638 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2025-10-30 10:28:48,638 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2025-10-30 10:28:48,639 - Knowledge - INFO - LLM Processing: 1631.19s (2174.5%)
+2025-10-30 10:28:48,639 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2025-10-30 10:28:48,639 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2025-10-30 10:28:48,640 - Knowledge - INFO - WebSocket Communication: 0.00s (0.0%)
+2025-10-30 10:28:48,640 - Knowledge - INFO - 
+[LLM_STATS]
+2025-10-30 10:28:48,641 - Knowledge - INFO - Total LLM calls: 41
+2025-10-30 10:28:48,641 - Knowledge - INFO - Average LLM response time: 39785ms
+2025-10-30 10:28:48,641 - Knowledge - INFO - Average prompt tokens: 47515.1
+2025-10-30 10:28:48,641 - Knowledge - INFO - Average completion tokens: 9581.1
+2025-10-30 10:28:48,642 - Knowledge - INFO - Total prompt tokens: 1948118
+2025-10-30 10:28:48,642 - Knowledge - INFO - Total completion tokens: 392826
+2025-10-30 10:28:48,642 - Knowledge - INFO - Total LLM cost: $0.0000
+2025-10-30 10:28:48,643 - Knowledge - INFO - 
+[DATABASE_STATS]
+2025-10-30 10:28:48,643 - Knowledge - INFO - MongoDB operations: 0
+2025-10-30 10:28:48,643 - Knowledge - INFO - Redis operations: 0
+2025-10-30 10:28:48,644 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2025-10-30 10:28:48,644 - Knowledge - INFO - WebSocket messages sent: 4
+2025-10-30 10:28:48,644 - Knowledge - INFO - Average message size: 136.2 bytes
+2025-10-30 10:28:48,645 - Knowledge - INFO - 
+[WORKER_STATS]
+2025-10-30 10:28:48,645 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2025-10-30 10:28:48,645 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2025-10-30 10:28:48,645 - Knowledge - INFO - ==================================================
+2025-10-30 10:28:48,646 - Knowledge - INFO - ==================================================
+2025-10-30 10:28:48,646 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2025-10-30 10:28:48,646 - Knowledge - INFO - ==================================================
+2025-10-30 10:28:48,647 - Knowledge - INFO - Total processing time: 75.08 seconds (1.25 minutes)
+2025-10-30 10:28:48,647 - Knowledge - INFO - Files processed: 130 of 130
+2025-10-30 10:28:48,647 - Knowledge - INFO - Processing rate: 1.73 files/second
+2025-10-30 10:28:48,648 - Knowledge - INFO - WebSocket messages sent: 2
+2025-10-30 10:28:48,648 - Knowledge - INFO - MongoDB operations: 130
+2025-10-30 10:28:48,648 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2025-10-30 10:28:48,649 - Knowledge - INFO - LLM costs: $0.0179
+2025-10-30 10:28:48,649 - Knowledge - INFO - Prompt tokens: 102102
+2025-10-30 10:28:48,650 - Knowledge - INFO - Completion tokens: 19334
+2025-10-30 10:28:48,650 - Knowledge - INFO - Updating org costs, total cost: 0.017943800000000003
+2025-10-30 10:28:49,553 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 270, Duration: 0ms
+2025-10-30 10:28:49,561 - Knowledge - INFO - Saving knowledge to Redis...
+2025-10-30 10:28:49,620 - Knowledge - INFO - Knowledge saved to Redis successfully
